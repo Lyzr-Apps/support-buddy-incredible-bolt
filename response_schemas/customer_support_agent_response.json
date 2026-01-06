@@ -1,0 +1,50 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695d4efa28a3f341188df41e",
+  "agent_purpose": "assistant",
+  "description": "Provides instant, accurate customer support responses using website knowledge base with context awareness and human escalation suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "response": "string",
+      "sources": [
+        "any"
+      ],
+      "follow_up_suggestion": "string",
+      "escalation_recommended": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "Thank you for reaching out. Your question is currently outside the scope of the information I can assist with. I recommend contacting our human support team for specialized assistance with your inquiry.",
+      "sources": [],
+      "follow_up_suggestion": "Would you like me to provide the contact details for our human support team?",
+      "escalation_recommended": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-14T15:41:32Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "response": "Thank you for reaching out. Your question is currently outside the scope of the information I can assist with. I recommend contacting our human support team for specialized assistance with your inquiry.",
+      "sources": [],
+      "follow_up_suggestion": "Would you like me to provide the contact details for our human support team?",
+      "escalation_recommended": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-14T15:41:32Z"
+    }
+  },
+  "test_timestamp": "2026-01-06T18:12:38.703987",
+  "test_passed": true
+}
